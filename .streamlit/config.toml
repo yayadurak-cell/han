@@ -1,0 +1,19 @@
+[server]
+port = 8501
+headless = true
+
+# 파일을 저장하면 앱이 자동으로 다시 그려진다.
+# 이 줄이 없으면 "Source file changed" 배너만 뜨고 갱신되지 않는다.
+# 강의 3단계의 "저장하면 저절로 바뀝니다" 대사가 이 줄에 달려 있다.
+runOnSave = true
+
+# Codespaces 포트 포워딩은 프록시를 거치면서 WebSocket 헤더를 변형한다.
+# 아래 두 줄이 없으면 미리보기가 "Please wait..."에서 멈춘다. 실습의 생사가 걸린 두 줄.
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"

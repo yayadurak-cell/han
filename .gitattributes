@@ -1,0 +1,9 @@
+# 컨테이너(리눅스)에서 실행되는 파일은 반드시 LF 줄바꿈으로 유지한다.
+# Windows에서 CRLF로 커밋되면 컨테이너의 bash가
+#   .devcontainer/start.sh: line 2: $'\r': command not found
+# 로 죽고, 앱이 아예 안 뜬다. (이 PC의 git은 core.autocrlf=true 상태다.)
+*.sh   text eol=lf
+*.py   text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md   text eol=lf

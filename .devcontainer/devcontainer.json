@@ -1,0 +1,32 @@
+{
+  "name": "수업도구",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ],
+      "settings": {
+        "editor.fontSize": 16,
+        "terminal.integrated.fontSize": 15,
+        "editor.wordWrap": "on",
+        "editor.minimap.enabled": false,
+        "workbench.startupEditor": "none",
+        "files.autoSave": "off"
+      }
+    }
+  },
+
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  "postAttachCommand": "bash .devcontainer/start.sh",
+
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": {
+      "label": "수업도구",
+      "onAutoForward": "openPreview"
+    }
+  }
+}
